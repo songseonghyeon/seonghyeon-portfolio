@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-label="GitHub Actions 기반 자동 배포">
+<rect width="1200" height="640" fill="#FFFFFF"/>
+<text x="64" y="58" text-anchor="start" font-family="NanumSquare" font-weight="600" font-size="13" letter-spacing="1.7" fill="#78837C">ALBOT   /   TECHNICAL NOTE 04</text>
+<text x="64" y="108" text-anchor="start" font-family="NanumSquare" font-weight="700" font-size="30" letter-spacing="0" fill="#26302B">GitHub Actions 기반 자동 배포</text>
+<text x="64" y="141" text-anchor="start" font-family="NanumSquare" font-weight="400" font-size="15" letter-spacing="0" fill="#56635C">소스 변경부터 AWS EC2 운영 반영까지 이어지는 배포 경로</text>
+<line x1="64" y1="167" x2="1136" y2="167" stroke="#DCE2DD" stroke-width="1.2"/>
+<line x1="64" y1="563" x2="1136" y2="563" stroke="#DCE2DD" stroke-width="1.2"/>
+<text x="64" y="594" text-anchor="start" font-family="NanumSquare" font-weight="400" font-size="15" letter-spacing="0" fill="#56635C">Git Push 이후 Docker 이미지 빌드와 운영 서버 반영 확인</text>
+<rect x="70" y="264" width="176" height="142" rx="7" fill="#FFFFFF" stroke="#DCE2DD" stroke-width="1.3"/>
+<text x="88" y="293" text-anchor="start" font-family="NanumSquare" font-weight="600" font-size="13" letter-spacing="0.1" fill="#78837C">01 / SOURCE</text>
+<text x="88" y="326" text-anchor="start" font-family="NanumSquare" font-weight="650" font-size="21" letter-spacing="0" fill="#26302B">Git Push</text>
+<text x="88" y="351" text-anchor="start" font-family="NanumSquare" font-weight="400" font-size="14" letter-spacing="0" fill="#56635C">변경 코드 업로드</text>
+<rect x="293" y="264" width="176" height="142" rx="7" fill="#FFFFFF" stroke="#DCE2DD" stroke-width="1.3"/>
+<text x="311" y="293" text-anchor="start" font-family="NanumSquare" font-weight="600" font-size="13" letter-spacing="0.1" fill="#78837C">02 / CI</text>
+<text x="311" y="326" text-anchor="start" font-family="NanumSquare" font-weight="650" font-size="21" letter-spacing="0" fill="#26302B">GitHub Actions</text>
+<text x="311" y="351" text-anchor="start" font-family="NanumSquare" font-weight="400" font-size="14" letter-spacing="0" fill="#56635C">Workflow 실행</text>
+<rect x="516" y="264" width="176" height="142" rx="7" fill="#FFFFFF" stroke="#DCE2DD" stroke-width="1.3"/>
+<text x="534" y="293" text-anchor="start" font-family="NanumSquare" font-weight="600" font-size="13" letter-spacing="0.1" fill="#78837C">03 / BUILD</text>
+<text x="534" y="326" text-anchor="start" font-family="NanumSquare" font-weight="650" font-size="21" letter-spacing="0" fill="#26302B">Docker 이미지</text>
+<text x="534" y="351" text-anchor="start" font-family="NanumSquare" font-weight="400" font-size="14" letter-spacing="0" fill="#56635C">애플리케이션 빌드</text>
+<rect x="739" y="264" width="176" height="142" rx="7" fill="#FFFFFF" stroke="#DCE2DD" stroke-width="1.3"/>
+<text x="757" y="293" text-anchor="start" font-family="NanumSquare" font-weight="600" font-size="13" letter-spacing="0.1" fill="#78837C">04 / REGISTRY</text>
+<text x="757" y="326" text-anchor="start" font-family="NanumSquare" font-weight="650" font-size="21" letter-spacing="0" fill="#26302B">Docker Hub</text>
+<text x="757" y="351" text-anchor="start" font-family="NanumSquare" font-weight="400" font-size="14" letter-spacing="0" fill="#56635C">이미지 저장소</text>
+<rect x="962" y="264" width="176" height="142" rx="7" fill="#FFFFFF" stroke="#DCE2DD" stroke-width="1.3"/>
+<text x="980" y="293" text-anchor="start" font-family="NanumSquare" font-weight="600" font-size="13" letter-spacing="0.1" fill="#78837C">05 / DEPLOY</text>
+<text x="980" y="326" text-anchor="start" font-family="NanumSquare" font-weight="650" font-size="21" letter-spacing="0" fill="#26302B">AWS EC2</text>
+<text x="980" y="351" text-anchor="start" font-family="NanumSquare" font-weight="400" font-size="14" letter-spacing="0" fill="#56635C">운영 환경 반영</text>
+<line x1="246" y1="335" x2="281" y2="335" stroke="#56635C" stroke-width="1.9"/>
+<line x1="273.2806218677256" y1="330.372776075122" x2="281" y2="335" stroke="#56635C" stroke-width="1.9"/>
+<line x1="273.2806218677256" y1="339.627223924878" x2="281" y2="335" stroke="#56635C" stroke-width="1.9"/>
+<line x1="469" y1="335" x2="504" y2="335" stroke="#56635C" stroke-width="1.9"/>
+<line x1="496.2806218677256" y1="330.372776075122" x2="504" y2="335" stroke="#56635C" stroke-width="1.9"/>
+<line x1="496.2806218677256" y1="339.627223924878" x2="504" y2="335" stroke="#56635C" stroke-width="1.9"/>
+<line x1="692" y1="335" x2="727" y2="335" stroke="#56635C" stroke-width="1.9"/>
+<line x1="719.2806218677256" y1="330.372776075122" x2="727" y2="335" stroke="#56635C" stroke-width="1.9"/>
+<line x1="719.2806218677256" y1="339.627223924878" x2="727" y2="335" stroke="#56635C" stroke-width="1.9"/>
+<line x1="915" y1="335" x2="950" y2="335" stroke="#56635C" stroke-width="1.9"/>
+<line x1="942.2806218677256" y1="330.372776075122" x2="950" y2="335" stroke="#56635C" stroke-width="1.9"/>
+<line x1="942.2806218677256" y1="339.627223924878" x2="950" y2="335" stroke="#56635C" stroke-width="1.9"/>
+<line x1="70" y1="455" x2="1137" y2="455" stroke="#DCE2DD" stroke-width="1"/>
+<text x="70" y="492" text-anchor="start" font-family="NanumSquare" font-weight="600" font-size="14" letter-spacing="0" fill="#78837C">SOURCE</text>
+<text x="290" y="492" text-anchor="start" font-family="NanumSquare" font-weight="600" font-size="14" letter-spacing="0" fill="#78837C">AUTOMATION</text>
+<text x="518" y="492" text-anchor="start" font-family="NanumSquare" font-weight="600" font-size="14" letter-spacing="0" fill="#78837C">IMAGE</text>
+<text x="743" y="492" text-anchor="start" font-family="NanumSquare" font-weight="600" font-size="14" letter-spacing="0" fill="#78837C">DELIVERY</text>
+<text x="964" y="492" text-anchor="start" font-family="NanumSquare" font-weight="600" font-size="14" letter-spacing="0" fill="#78837C">SERVER</text>
+</svg>

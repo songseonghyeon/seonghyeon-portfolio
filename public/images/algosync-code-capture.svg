@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-label="문제 제출 코드 수집 안정화">
+<rect width="1200" height="640" fill="#FFFFFF"/>
+<text x="64" y="58" text-anchor="start" font-family="NanumSquare" font-weight="600" font-size="13" letter-spacing="1.7" fill="#78837C">ALBOT   /   TECHNICAL NOTE 03</text>
+<text x="64" y="108" text-anchor="start" font-family="NanumSquare" font-weight="700" font-size="30" letter-spacing="0" fill="#26302B">문제 제출 코드 수집 안정화</text>
+<text x="64" y="141" text-anchor="start" font-family="NanumSquare" font-weight="400" font-size="15" letter-spacing="0" fill="#56635C">채점 완료 시점과 실제 에디터 데이터에 맞춰 코드 수집 과정 개선</text>
+<line x1="64" y1="167" x2="1136" y2="167" stroke="#DCE2DD" stroke-width="1.2"/>
+<line x1="64" y1="563" x2="1136" y2="563" stroke="#DCE2DD" stroke-width="1.2"/>
+<text x="64" y="594" text-anchor="start" font-family="NanumSquare" font-weight="400" font-size="15" letter-spacing="0" fill="#56635C">4초 후 1회 조회에서 채점 완료 확인으로 변경하고 CodeMirror에서 전체 코드 수집</text>
+<text x="74" y="213" text-anchor="start" font-family="NanumSquare" font-weight="700" font-size="13" letter-spacing="1" fill="#78837C">BEFORE</text>
+<rect x="74" y="235" width="306" height="126" rx="7" fill="#F8FAF8" stroke="#DCE2DD" stroke-width="1.3"/>
+<text x="92" y="264" text-anchor="start" font-family="NanumSquare" font-weight="600" font-size="13" letter-spacing="0.1" fill="#78837C">채점 결과 확인</text>
+<text x="92" y="297" text-anchor="start" font-family="NanumSquare" font-weight="650" font-size="21" letter-spacing="0" fill="#26302B">4초 후 한 번 조회</text>
+<text x="92" y="322" text-anchor="start" font-family="NanumSquare" font-weight="400" font-size="14" letter-spacing="0" fill="#56635C">채점 지연 시 결과 조회 실패</text>
+<rect x="460" y="235" width="311" height="126" rx="7" fill="#F8FAF8" stroke="#DCE2DD" stroke-width="1.3"/>
+<text x="478" y="264" text-anchor="start" font-family="NanumSquare" font-weight="600" font-size="13" letter-spacing="0.1" fill="#78837C">코드 수집</text>
+<text x="478" y="297" text-anchor="start" font-family="NanumSquare" font-weight="650" font-size="21" letter-spacing="0" fill="#26302B">화면 표시 영역 활용</text>
+<text x="478" y="322" text-anchor="start" font-family="NanumSquare" font-weight="400" font-size="14" letter-spacing="0" fill="#56635C">긴 코드 일부 누락 가능</text>
+<line x1="380" y1="297" x2="460" y2="297" stroke="#56635C" stroke-width="1.9"/>
+<line x1="452.2806218677256" y1="292.372776075122" x2="460" y2="297" stroke="#56635C" stroke-width="1.9"/>
+<line x1="452.2806218677256" y1="301.627223924878" x2="460" y2="297" stroke="#56635C" stroke-width="1.9"/>
+<line x1="74" y1="386" x2="1124" y2="386" stroke="#EDF0ED" stroke-width="1.4"/>
+<text x="74" y="414" text-anchor="start" font-family="NanumSquare" font-weight="700" font-size="13" letter-spacing="1" fill="#355E4A">AFTER</text>
+<rect x="74" y="431" width="240" height="108" rx="7" fill="#FFFFFF" stroke="#DCE2DD" stroke-width="1.3"/>
+<text x="92" y="460" text-anchor="start" font-family="NanumSquare" font-weight="600" font-size="13" letter-spacing="0.1" fill="#78837C">채점 상태</text>
+<text x="92" y="493" text-anchor="start" font-family="NanumSquare" font-weight="650" font-size="21" letter-spacing="0" fill="#26302B">주기적으로 확인</text>
+<text x="92" y="518" text-anchor="start" font-family="NanumSquare" font-weight="400" font-size="14" letter-spacing="0" fill="#56635C">최대 3분</text>
+<rect x="361" y="431" width="240" height="108" rx="7" fill="#FFFFFF" stroke="#DCE2DD" stroke-width="1.3"/>
+<text x="379" y="460" text-anchor="start" font-family="NanumSquare" font-weight="600" font-size="13" letter-spacing="0.1" fill="#78837C">완료 확인</text>
+<text x="379" y="493" text-anchor="start" font-family="NanumSquare" font-weight="650" font-size="21" letter-spacing="0" fill="#26302B">채점 종료 후 진행</text>
+<text x="379" y="518" text-anchor="start" font-family="NanumSquare" font-weight="400" font-size="14" letter-spacing="0" fill="#56635C">4초 대기 방식 개선</text>
+<rect x="648" y="431" width="240" height="108" rx="7" fill="#FFFFFF" stroke="#DCE2DD" stroke-width="1.3"/>
+<text x="666" y="460" text-anchor="start" font-family="NanumSquare" font-weight="600" font-size="13" letter-spacing="0.1" fill="#78837C">CodeMirror API</text>
+<text x="666" y="493" text-anchor="start" font-family="NanumSquare" font-weight="650" font-size="21" letter-spacing="0" fill="#26302B">에디터 데이터 읽기</text>
+<text x="666" y="518" text-anchor="start" font-family="NanumSquare" font-weight="400" font-size="14" letter-spacing="0" fill="#56635C">긴 코드 포함</text>
+<rect x="935" y="431" width="190" height="108" rx="7" fill="#FFFFFF" stroke="#DCE2DD" stroke-width="1.3"/>
+<text x="953" y="460" text-anchor="start" font-family="NanumSquare" font-weight="600" font-size="13" letter-spacing="0.1" fill="#78837C">AI REVIEW</text>
+<text x="953" y="493" text-anchor="start" font-family="NanumSquare" font-weight="650" font-size="21" letter-spacing="0" fill="#26302B">리뷰 요청</text>
+<text x="953" y="518" text-anchor="start" font-family="NanumSquare" font-weight="400" font-size="14" letter-spacing="0" fill="#56635C">수집한 코드 전달</text>
+<line x1="314" y1="486" x2="361" y2="486" stroke="#56635C" stroke-width="1.9"/>
+<line x1="353.2806218677256" y1="481.372776075122" x2="361" y2="486" stroke="#56635C" stroke-width="1.9"/>
+<line x1="353.2806218677256" y1="490.627223924878" x2="361" y2="486" stroke="#56635C" stroke-width="1.9"/>
+<line x1="601" y1="486" x2="648" y2="486" stroke="#56635C" stroke-width="1.9"/>
+<line x1="640.2806218677256" y1="481.372776075122" x2="648" y2="486" stroke="#56635C" stroke-width="1.9"/>
+<line x1="640.2806218677256" y1="490.627223924878" x2="648" y2="486" stroke="#56635C" stroke-width="1.9"/>
+<line x1="888" y1="486" x2="935" y2="486" stroke="#56635C" stroke-width="1.9"/>
+<line x1="927.2806218677256" y1="481.372776075122" x2="935" y2="486" stroke="#56635C" stroke-width="1.9"/>
+<line x1="927.2806218677256" y1="490.627223924878" x2="935" y2="486" stroke="#56635C" stroke-width="1.9"/>
+</svg>

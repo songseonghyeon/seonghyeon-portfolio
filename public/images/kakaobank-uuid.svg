@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660">
+<rect x="0" y="0" width="1200" height="660" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="1.6"/>
+<text x="54" y="55" font-family="Noto Sans CJK KR, Noto Sans KR, NanumSquare, Malgun Gothic, sans-serif" font-size="17" fill="#2f7159" font-weight="700">KAKAOBANK  /  SECURITY OPERATIONS</text>
+<text x="1146" y="55" font-family="Noto Sans CJK KR, Noto Sans KR, NanumSquare, Malgun Gothic, sans-serif" font-size="18" fill="#65716a" font-weight="600" text-anchor="end">04  /  DEVICE IDENTITY</text>
+<path d="M54 76 L1146 76" stroke="#dfe6e0" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<text x="54" y="136" font-family="Noto Sans CJK KR, Noto Sans KR, NanumSquare, Malgun Gothic, sans-serif" font-size="38" fill="#202b26" font-weight="700">Hostname 대신 UUID 기준 적용</text>
+<text x="54" y="178" font-family="Noto Sans CJK KR, Noto Sans KR, NanumSquare, Malgun Gothic, sans-serif" font-size="21" fill="#65716a" font-weight="400">같은 단말의 이름이 변경될 때 중복 등록되던 문제 개선</text>
+<text x="56" y="237" font-family="Noto Sans CJK KR, Noto Sans KR, NanumSquare, Malgun Gothic, sans-serif" font-size="20" fill="#a35441" font-weight="700">변경 전</text>
+<text x="628" y="237" font-family="Noto Sans CJK KR, Noto Sans KR, NanumSquare, Malgun Gothic, sans-serif" font-size="20" fill="#2f7159" font-weight="700">변경 후</text>
+<path d="M599 218 L599 533" stroke="#dfe6e0" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+<rect x="56" y="256" width="515" height="278" rx="8" fill="#fafbfa" stroke="#dfe6e0" stroke-width="1.6"/>
+<text x="84" y="298" font-family="Noto Sans CJK KR, Noto Sans KR, NanumSquare, Malgun Gothic, sans-serif" font-size="26" fill="#202b26" font-weight="700">Hostname 기준 식별</text>
+<text x="84" y="342" font-family="Noto Sans CJK KR, Noto Sans KR, NanumSquare, Malgun Gothic, sans-serif" font-size="19" fill="#65716a" font-weight="400">동일 단말 / 이름 변경</text>
+<rect x="84" y="368" width="214" height="60" rx="8" fill="#ffffff" stroke="#dfe6e0" stroke-width="1.6"/>
+<text x="106" y="407" font-family="Noto Sans CJK KR, Noto Sans KR, NanumSquare, Malgun Gothic, sans-serif" font-size="25" fill="#202b26" font-weight="700">HOST-A</text>
+<rect x="326" y="368" width="214" height="60" rx="8" fill="#ffffff" stroke="#dfe6e0" stroke-width="1.6"/>
+<text x="348" y="407" font-family="Noto Sans CJK KR, Noto Sans KR, NanumSquare, Malgun Gothic, sans-serif" font-size="25" fill="#202b26" font-weight="700">HOST-B</text>
+<path d="M298 398 L325 398" stroke="#a35441" stroke-width="2.3" stroke-linecap="round" fill="none"/><path d="M317 392 L325 398 L317 404" fill="none" stroke="#a35441" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="84" y="456" width="456" height="54" rx="8" fill="#faf3ef" stroke="#efd6cd" stroke-width="1.6"/>
+<text x="312" y="492" font-family="Noto Sans CJK KR, Noto Sans KR, NanumSquare, Malgun Gothic, sans-serif" font-size="21" fill="#a35441" font-weight="600" text-anchor="middle">서로 다른 등록 정보가 생성됨</text>
+<rect x="628" y="256" width="516" height="278" rx="8" fill="#fafbfa" stroke="#dfe6e0" stroke-width="1.6"/>
+<text x="656" y="298" font-family="Noto Sans CJK KR, Noto Sans KR, NanumSquare, Malgun Gothic, sans-serif" font-size="26" fill="#202b26" font-weight="700">UUID 기준 식별</text>
+<text x="656" y="342" font-family="Noto Sans CJK KR, Noto Sans KR, NanumSquare, Malgun Gothic, sans-serif" font-size="19" fill="#65716a" font-weight="400">Hostname이 달라도 동일 식별자 유지</text>
+<rect x="656" y="368" width="460" height="60" rx="8" fill="#ffffff" stroke="#dfe6e0" stroke-width="1.6"/>
+<text x="682" y="406" font-family="Noto Sans CJK KR, Noto Sans KR, NanumSquare, Malgun Gothic, sans-serif" font-size="25" fill="#2f7159" font-weight="700">UUID 동일</text>
+<text x="1090" y="406" font-family="Noto Sans CJK KR, Noto Sans KR, NanumSquare, Malgun Gothic, sans-serif" font-size="20" fill="#65716a" font-weight="600" text-anchor="end">1개 단말</text>
+<rect x="656" y="456" width="460" height="54" rx="8" fill="#edf3ee" stroke="#d5e6d9" stroke-width="1.6"/>
+<text x="886" y="492" font-family="Noto Sans CJK KR, Noto Sans KR, NanumSquare, Malgun Gothic, sans-serif" font-size="22" fill="#2f7159" font-weight="700" text-anchor="middle">기존 등록 정보로 식별</text>
+<path d="M54 569 L1146 569" stroke="#dfe6e0" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<text x="54" y="602" font-family="Noto Sans CJK KR, Noto Sans KR, NanumSquare, Malgun Gothic, sans-serif" font-size="18" fill="#2f7159" font-weight="700">재등록 시나리오</text>
+<text x="54" y="635" font-family="Noto Sans CJK KR, Noto Sans KR, NanumSquare, Malgun Gothic, sans-serif" font-size="22" fill="#202b26" font-weight="500">재등록 및 호스트명 변경 후 중복 등록이 발생하지 않는지 확인</text>
+</svg>
